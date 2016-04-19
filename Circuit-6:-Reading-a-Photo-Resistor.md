@@ -1,1 +1,0 @@
-#Circuit 6: Reading a Photo Resistor
