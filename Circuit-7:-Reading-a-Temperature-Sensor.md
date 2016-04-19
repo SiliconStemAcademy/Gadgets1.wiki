@@ -1,1 +1,0 @@
-#Circuit 7: Reading a Temperature Sensor
