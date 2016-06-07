@@ -1,1 +1,1 @@
-#Circuit 02: Reading a Potentiometer
+![](https://cdn.sparkfun.com/r/600-600/assets/learn_tutorials/3/1/0/RedBoard_circuit_02-v3_2.png)#Circuit 02: Reading a Potentiometer
